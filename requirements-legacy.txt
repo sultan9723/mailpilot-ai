@@ -1,0 +1,4 @@
+pandas
+openpyxl
+pyqt5
+python-dotenv
